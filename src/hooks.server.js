@@ -3,10 +3,15 @@ let host="http://localhost:16000";
 
 // let api_target = "https://206.189.139.76:16001";
 // let api_target = "https://ts.grcls.in";
-let api_target = "https://api.grcls.in";
+// let api_target = "https://api.grcls.in";
+
+let api_target = "https://apiaa.grcls.in";
+
 
 // let api_host = "ts.grcls.in";
-let api_host = "api.grcls.in";
+// let api_host = "api.grcls.in";
+let api_host = "apiaa.grcls.in";
+
 
 // let api_target = "https://ts.grcls.in";
 
